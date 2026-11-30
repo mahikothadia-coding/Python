@@ -11,10 +11,10 @@ name_lbl = Label(text="Full name" , bg = "pink" , )
 name_entry = Entry()
 
 def display():
-    name = name_entry.get
+    name = name_entry.get()
     global message 
     message = "Welcome to this application \n Today's date is - "
-    greet = "Hello " + name + "\n"
+    greet = "Hello"+name + "\n"
 
     text_box.insert(END, greet)
     text_box.insert(END, message)
