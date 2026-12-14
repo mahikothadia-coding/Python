@@ -20,7 +20,7 @@ def display():
     text_box.insert(END, message)
     text_box.insert(END, date.today().__format__("%d/%m/%Y"))
 
-text_box = Text(height=3)
+text_box = Text(height=3)e
 
 btn = Button(text = "Begin" , height=1,command=display, bg="blue",fg="white")
 
